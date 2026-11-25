@@ -531,21 +531,21 @@
       },
       {
         "name": "Ground",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "pcb_color": "rgb(128, 128, 128)",
         "priority": 1,
         "schematic_color": "rgb(128, 128, 128)",
         "tuning_profile": ""
       },
       {
         "name": "Power",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "pcb_color": "rgb(255, 6, 35)",
         "priority": 2,
         "schematic_color": "rgb(255, 6, 35)",
         "tuning_profile": ""
       },
       {
         "name": "USB",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "pcb_color": "rgb(73, 84, 255)",
         "priority": 0,
         "schematic_color": "rgb(73, 84, 255)",
         "tuning_profile": ""
