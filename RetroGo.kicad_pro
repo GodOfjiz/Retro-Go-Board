@@ -40,8 +40,8 @@
         "other_text_upright": false,
         "pads": {
           "drill": 0.0,
-          "height": 1.45,
-          "width": 1.175
+          "height": 0.95,
+          "width": 1.075
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -60,11 +60,11 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.5,
+          "min_clearance": 0.0,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 1,
-          "remove_islands": 0,
+          "remove_islands": 1,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
         }
@@ -76,7 +76,60 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "hole_clearance|129195000|109700000|a2edc35f-737e-43f3-98df-e84225150cfc|6403b17f-e1e7-4f57-97e0-a69d8c9c3913",
+          ""
+        ],
+        [
+          "hole_clearance|129195000|109700000|c1af4e58-1267-4d9b-86de-c9e7df2df470|6403b17f-e1e7-4f57-97e0-a69d8c9c3913",
+          ""
+        ],
+        [
+          "hole_clearance|129195000|115800000|00d89357-a1f1-4302-9550-4d6cdc6c1680|c0cb36bc-4fb0-4cea-aa54-252c08a8931c",
+          ""
+        ],
+        [
+          "hole_clearance|129195000|115800000|a4e272de-ff63-45a4-b6f4-3db3c371b481|c0cb36bc-4fb0-4cea-aa54-252c08a8931c",
+          ""
+        ],
+        [
+          "silk_edge_clearance|45000000|109650000|4450c1bf-8183-42db-ae51-92077f19ecef|f6eebfb5-e85c-4c8d-9443-21773f4a8fda",
+          ""
+        ],
+        [
+          "silk_edge_clearance|45000000|109900000|4450c1bf-8183-42db-ae51-92077f19ecef|b2ab5dec-d31f-4b08-8e9b-b046449c9708",
+          ""
+        ],
+        [
+          "silk_edge_clearance|45000000|110150000|4450c1bf-8183-42db-ae51-92077f19ecef|01ca57ed-c62e-4140-ae1f-8ac0843040a7",
+          ""
+        ],
+        [
+          "silk_edge_clearance|45000000|112750000|4450c1bf-8183-42db-ae51-92077f19ecef|2148fb46-225d-4792-b056-d10b2a8170a4",
+          ""
+        ],
+        [
+          "silk_edge_clearance|45000000|115350000|4450c1bf-8183-42db-ae51-92077f19ecef|c447ca32-29b5-4804-b889-b44850323a0b",
+          ""
+        ],
+        [
+          "silk_edge_clearance|45000000|115600000|4450c1bf-8183-42db-ae51-92077f19ecef|4c13e9c5-8eec-48ee-be31-5eee51673dfe",
+          ""
+        ],
+        [
+          "silk_edge_clearance|45000000|115850000|4450c1bf-8183-42db-ae51-92077f19ecef|32361546-faa3-4f8a-8580-f9de7111dd2f",
+          ""
+        ],
+        [
+          "silk_over_copper|49450000|112750000|2148fb46-225d-4792-b056-d10b2a8170a4|470c378d-6b58-441e-914b-741abe774d80",
+          ""
+        ],
+        [
+          "silk_over_copper|56450000|112750000|2148fb46-225d-4792-b056-d10b2a8170a4|6f337815-076b-4f28-9fc5-2f4caf7a4a39",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -259,7 +312,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "v1.0"
+      "sch_revision": "v1.1"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -728,7 +781,7 @@
       "include_excluded_from_bom": true,
       "name": "",
       "sort_asc": true,
-      "sort_field": "Reference"
+      "sort_field": "Value"
     },
     "bus_aliases": {},
     "connection_grid_size": 50.0,
@@ -771,7 +824,7 @@
         "uuid": "8afcb8dd-a17c-49be-9951-5537bfebcba4"
       }
     ],
-    "used_designators": "#FLG1-4,#PWR1-46,C1-24,D1-3,FB1,J1-5,Q1-3,R1-15,SW1-13,U1-6",
+    "used_designators": "#FLG1-4,#PWR1-49,C1-24,D1-3,FB1,H1-4,J1-5,Q1-3,R1-15,SW1-13,TP1-6,U1-6",
     "variants": []
   },
   "sheets": [
