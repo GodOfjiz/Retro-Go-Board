@@ -7,7 +7,7 @@
 	(title_block
 		(title "RetroGo")
 		(date "2026-10-22")
-		(rev "v1.1")
+		(rev "v1.2")
 		(company "Jas")
 	)
 	(lib_symbols
@@ -6809,12 +6809,12 @@
 		(uuid "b3732397-8584-45bd-9910-006baf4f3be0")
 	)
 	(no_connect
-		(at 127 142.24)
-		(uuid "c7d0584f-d9d5-4a80-b3de-ddedd07673bd")
+		(at 127 182.88)
+		(uuid "b59d0931-0ba5-454a-b3c3-4ac2440beaa9")
 	)
 	(no_connect
-		(at 127 147.32)
-		(uuid "d59b5c72-c298-4ea3-8f6e-c1083f4977f1")
+		(at 127 142.24)
+		(uuid "c7d0584f-d9d5-4a80-b3de-ddedd07673bd")
 	)
 	(no_connect
 		(at 35.56 185.42)
@@ -8402,16 +8402,6 @@
 	)
 	(wire
 		(pts
-			(xy 127 182.88) (xy 139.7 182.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c2ece05f-8028-4332-bfe9-9ef3ea8d3ff7")
-	)
-	(wire
-		(pts
 			(xy 143.51 17.78) (xy 151.13 17.78)
 		)
 		(stroke
@@ -9162,6 +9152,30 @@
 			)
 		)
 	)
+	(global_label "B"
+		(shape bidirectional)
+		(at 29.21 123.19 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0e0bd760-93bb-4c0d-8441-b09fc68c6ba1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 23.8435 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "USBD+"
 		(shape bidirectional)
 		(at 134.62 124.46 0)
@@ -9738,30 +9752,6 @@
 			)
 		)
 	)
-	(global_label "B"
-		(shape bidirectional)
-		(at 29.21 128.27 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6fed729e-9d34-433c-a79e-6afdd1434f73")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 23.8435 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "BL"
 		(shape bidirectional)
 		(at 279.4 93.98 0)
@@ -9799,6 +9789,30 @@
 		(uuid "71c9f28c-0527-4243-8a11-d5c99d4b4619")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 147.7879 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "A"
+		(shape bidirectional)
+		(at 127 147.32 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "773338aa-e283-46d4-982b-58749bff7880")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 132.1851 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9855,30 +9869,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "A"
-		(shape bidirectional)
-		(at 29.21 123.19 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "7f7e539d-50a3-4051-ab9c-3f9475632147")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 24.0249 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -10122,30 +10112,6 @@
 			)
 		)
 	)
-	(global_label "START"
-		(shape bidirectional)
-		(at 139.7 182.88 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "b40882ea-6f93-45d0-a55f-14efab87d05b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 149.2998 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "UP"
 		(shape bidirectional)
 		(at 129.54 165.1 0)
@@ -10191,6 +10157,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "START"
+		(shape bidirectional)
+		(at 29.21 128.27 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bd87a3ff-0292-4c18-8f43-4d797a3461ff")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 19.6102 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
